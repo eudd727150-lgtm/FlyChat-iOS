@@ -1,0 +1,37 @@
+# FlyChat for iOS
+
+Independent, **unofficial Telegram API client**, based on TelegramMessenger/Telegram-iOS. Not affiliated with or endorsed by Telegram. GPL-2.0-or-later for the covered application code; third-party components retain their respective licenses.
+
+## Source releases
+
+Complete corresponding source: https://github.com/eudd727150-lgtm/FlyChat-iOS/releases . Each **source-release asset** includes the modified main tree, checked-out dependency source, original license notices, build tools and a SHA-256 file manifest. The small GitHub repository is an index; use the attached full-source asset rather than its automatic Source code.zip.
+
+Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications dated 2026-12-09 are summarized in `NOTICE` and `docs/flychat-distribution.md`.
+
+## Changes
+
+- Original FlyChat bubble/F branding and a prominent unofficial Telegram API disclosure.
+- Up to 20 signed-in accounts, two local PIN/pattern credentials and account groups.
+- Basic access without an active subscription: up to five chosen primary-group accounts; other accounts remain signed in but paused, secondary unlock disabled.
+- Apple StoreKit subscription purchase, restore and verified entitlement handling.
+- Square chat-list avatars and startup/settings fixes.
+
+Requested US subscription prices: USD 2/month or USD 20/year. These are pricing intentions until App Store products are configured; the purchase UI uses Apple's localized product prices. FlyChat is separate from Telegram Premium. Official sponsored-message support is retained.
+
+## Building your copy
+
+1. Extract the full source archive. Dependencies are already included; no private repository access is required for their source. Check `SOURCE-FILES.sha256` and `SOURCE-DEPENDENCIES.json` in the archive.
+2. Install the Xcode version pinned by `versions.json` and its iOS platform support, and Python 3. The Make wrapper resolves the pinned Bazel version. Read the upstream `README.md` for the standard build workflow.
+3. Copy `build-system/flychat-configuration.example.json` to a private file **outside this source tree**. Fill in your own Telegram API ID/hash, unique bundle ID, and Apple team ID. Keep credentials and signing material out of published repositories. Disable any capability your account cannot provision.
+4. Generate the project using the supported wrapper:
+
+   ```sh
+   python3 build-system/Make/Make.py --cacheDir /tmp/flychat-bazel-cache generateProject --configurationPath /absolute/path/to/your-private-configuration.json --xcodeManagedCodesigning
+   ```
+
+5. Open `Telegram/Telegram.xcodeproj`, select the Telegram scheme, your own signing team and a compatible iPhone, then build. Distribution signing and App Store records require your own account configuration. See the upstream guide for Release builds.
+6. `Telegram/FlyChatConfig.json` contains display preferences and public StoreKit product IDs, **not** paid entitlement flags. Replace product IDs with products registered for your own app. A self-built copy with no configured products operates in basic mode. You may modify GPL-covered source in accordance with its license.
+
+These sources do not include a paid Apple membership, Telegram account, API credentials, live subscription products or signing keys. Local private paths, an existing app's numeric App Store ID and developer signing profiles are deliberately not distributed.
+
+Support/privacy: https://eudd727150-lgtm.github.io/flychat-website/ . Contact: ydd727150@gmail.com.

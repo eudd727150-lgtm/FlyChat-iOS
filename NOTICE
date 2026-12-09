@@ -1,0 +1,13 @@
+FlyChat — independent, unofficial Telegram API client
+
+Based on TelegramMessenger/Telegram-iOS, upstream base commit 4334a025cfdfcbf10ed5d98d5f07914797e7c19f. Original authors and component-specific notices are preserved.
+
+Modifications dated 2026-12-09 include: FlyChat branding and welcome disclosure; up to 20 signed-in accounts; dual local PIN/pattern credential groups; five-account basic access on subscription expiry; StoreKit subscription integration; square chat-list avatars; initialization and settings fixes.
+
+The full source release includes the modified application, build scripts, assets and checked-out submodule contents. A file manifest and submodule revision inventory accompany each release. No signing private keys, developer credentials or personal configurations are required to exercise GPL source rights.
+
+Telegram API terms: https://core.telegram.org/api/terms
+Telegram for iOS license declaration: https://telegram.org/apps#source-code
+Original repository: https://github.com/TelegramMessenger/Telegram-iOS
+Source releases: https://github.com/eudd727150-lgtm/FlyChat-iOS/releases
+Support: ydd727150@gmail.com

@@ -1,0 +1,7 @@
+FlyChat is a modified version of Telegram for iOS, distributed under the GNU General Public License, version 2 or (at your option) any later version. See COPYING for the GPL v2 text.
+
+Copyright in the original code belongs to its respective authors. Existing copyright and license notices are retained. Third-party components retain their respective licenses; this notice does not relicense those components.
+
+FlyChat-specific modifications, including local account groups, subscription access controls and independent branding: Copyright (c) 2026 FlyChat contributors. These modifications are licensed under GPL-2.0-or-later.
+
+No trademark rights in Telegram or other third-party marks are granted. FlyChat is an independent, unofficial client.
