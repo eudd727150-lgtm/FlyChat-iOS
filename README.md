@@ -1,4 +1,4 @@
-# FlyChat for iOS
+# TeleDeck for iOS
 
 Independent, **unofficial Telegram API client**, based on TelegramMessenger/Telegram-iOS. Not affiliated with or endorsed by Telegram. GPL-2.0-or-later for the covered application code; third-party components retain their respective licenses.
 
@@ -6,17 +6,17 @@ Independent, **unofficial Telegram API client**, based on TelegramMessenger/Tele
 
 Complete corresponding source: https://github.com/eudd727150-lgtm/FlyChat-iOS/releases . Each **source-release asset** includes the modified main tree, checked-out dependency source, original license notices, build tools and a SHA-256 file manifest. The small GitHub repository is an index; use the attached full-source asset rather than its automatic Source code.zip.
 
-Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications dated 2026-12-09 are summarized in `NOTICE` and `docs/flychat-distribution.md`.
+Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications dated 2026-12-09 and 2026-12-10 are summarized in `NOTICE` and `docs/flychat-distribution.md`.
 
 ## Changes
 
-- Original FlyChat bubble/F branding and a prominent unofficial Telegram API disclosure.
+- Selected blue-background dual-paper-plane TeleDeck branding and a prominent unofficial Telegram API disclosure.
 - Up to 20 signed-in accounts, two local PIN/pattern credentials and account groups.
 - Basic access without an active subscription: up to five chosen primary-group accounts; other accounts remain signed in but paused, secondary unlock disabled.
 - Apple StoreKit subscription purchase, restore and verified entitlement handling.
 - Square chat-list avatars and startup/settings fixes.
 
-Requested US subscription prices: USD 2/month or USD 20/year. These are pricing intentions until App Store products are configured; the purchase UI uses Apple's localized product prices. FlyChat is separate from Telegram Premium. Official sponsored-message support is retained.
+Requested US subscription prices: USD 2/month or USD 20/year. These are pricing intentions until App Store products are configured; the purchase UI uses Apple's localized product prices. TeleDeck is separate from Telegram Premium. Official sponsored-message support is retained.
 
 ## Building your copy
 
@@ -35,3 +35,9 @@ Requested US subscription prices: USD 2/month or USD 20/year. These are pricing 
 These sources do not include a paid Apple membership, Telegram account, API credentials, live subscription products or signing keys. Local private paths, an existing app's numeric App Store ID and developer signing profiles are deliberately not distributed.
 
 Support/privacy: https://eudd727150-lgtm.github.io/flychat-website/ . Contact: ydd727150@gmail.com.
+
+## Current release preparation
+
+App Store title: **TeleDeck: Unofficial Telegram**. Subtitle: **Multi-Account & Private Groups**. Chinese promotional text: 多账号切换，双密码分组，工作生活各有空间。
+
+Planned availability: all selectable App Store countries/regions except China mainland, subject to local requirements and Apple review; automatically adding future territories is disabled. The prior FlyChat source release remains a historical version. Publish corresponding updated source before distributing a TeleDeck binary. Existing Bundle ID, Keychain/app-group identifiers, StoreKit product IDs and public source/support URLs are retained for compatibility. See `docs/teledeck-app-store-release.md` and `docs/flychat-upstream-update.md`.

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "basis": "Changes relative to upstream base commit; no original notices removed",
   "upstream_base": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
   "modified_or_added_files": [
@@ -9,15 +9,18 @@
     "LICENSE",
     "NOTICE",
     "README-FlyChat.md",
+    "README-TeleDeck.md",
     "Telegram/BUILD",
     "Telegram/FlyChatConfig.json",
     "Telegram/Telegram-iOS/Telegram.icon/Assets/FlyChatMark.svg",
+    "Telegram/Telegram-iOS/Telegram.icon/Assets/TeleDeck.png",
     "Telegram/Telegram-iOS/Telegram.icon/Assets/mtg.png",
     "Telegram/Telegram-iOS/Telegram.icon/icon.json",
     "Telegram/Telegram-iOS/ar.lproj/InfoPlist.strings",
     "Telegram/Telegram-iOS/ko.lproj/InfoPlist.strings",
     "build-system/flychat-configuration.example.json",
     "docs/flychat-distribution.md",
+    "docs/flychat-upstream-update.md",
     "docs/mtg-account-lock.md",
     "docs/mtg-account-lock/empty-admin.png",
     "docs/mtg-account-lock/locked.png",
@@ -25,6 +28,7 @@
     "docs/mtg-account-lock/secondary-denied.png",
     "docs/mtg-account-lock/settings.png",
     "docs/mtg-account-lock/transition-frames.png",
+    "docs/teledeck-app-store-release.md",
     "submodules/AccountUtils/Sources/AccountUtils.swift",
     "submodules/AuthorizationUI/Sources/AuthorizationSequenceSplashController.swift",
     "submodules/AuthorizationUI/Sources/FlyChatWelcomeController.swift",
@@ -47,6 +51,9 @@
     "submodules/TelegramUI/Components/Settings/SettingsModel/Tests/SettingsModelTests.swift",
     "submodules/TelegramUI/Components/Stories/AvatarStoryIndicatorComponent/Sources/AvatarStoryIndicatorComponent.swift",
     "submodules/TelegramUI/Sources/AppDelegate.swift",
-    "submodules/TelegramUI/Sources/SharedAccountContext.swift"
-  ]
+    "submodules/TelegramUI/Sources/SharedAccountContext.swift",
+    "tools/flychat-upstream.py"
+  ],
+  "display_name": "TeleDeck",
+  "previous_display_name": "FlyChat"
 }

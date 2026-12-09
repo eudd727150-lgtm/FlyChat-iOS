@@ -1,4 +1,4 @@
-FlyChat — independent, unofficial Telegram API client
+TeleDeck (formerly FlyChat) — independent, unofficial Telegram API client
 
 Based on TelegramMessenger/Telegram-iOS, upstream base commit 4334a025cfdfcbf10ed5d98d5f07914797e7c19f. Original authors and component-specific notices are preserved.
 
@@ -11,3 +11,5 @@ Telegram for iOS license declaration: https://telegram.org/apps#source-code
 Original repository: https://github.com/TelegramMessenger/Telegram-iOS
 Source releases: https://github.com/eudd727150-lgtm/FlyChat-iOS/releases
 Support: ydd727150@gmail.com
+
+Modifications dated 2026-12-10: TeleDeck display name and store metadata; user-selected dual-paper-plane blue icon and matching native welcome mark; worldwide-except-China-mainland release preparation and official-upstream checkpoint tooling. Existing Bundle ID, app groups, Keychain scopes and subscription product IDs are preserved.
