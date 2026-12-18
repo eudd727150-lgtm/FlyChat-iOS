@@ -42,4 +42,10 @@ Support/privacy: https://eudd727150-lgtm.github.io/flychat-website/ . Contact: y
 
 App Store title: **TeleDeck: Unofficial Telegram**. Subtitle: **Multi-Account & Private Groups**. Chinese promotional text: 多账号切换，双密码分组，工作生活各有空间。
 
-Planned availability: all selectable App Store countries/regions except China mainland, subject to local requirements and Apple review; automatically adding future territories is disabled. The current complete source for TeleDeck 13.5 (10001) is published at https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10001 . The prior FlyChat source release remains historical. App Store submission is still in preparation. Existing Bundle ID, Keychain/app-group identifiers, StoreKit product IDs and public source/support URLs are retained for compatibility. See `docs/teledeck-app-store-release.md` and `docs/flychat-upstream-update.md`.
+Build 10002 fixes the blank screen that could occur while an account profile was still loading and adjusts the welcome screen to fit the iPad window. Native TON wallet, transfer and staking functions are disabled for all users.
+
+The release is configured for 145 storefronts. China mainland, the 27 European Union member states including France, Afghanistan and Morocco are excluded. App Store submission is still in preparation.
+
+[TeleDeck 13.5 (10002) source and SHA-256 checksum](https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10002)
+
+[Previous 13.5 (10001) source](https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10001)
