@@ -6,7 +6,7 @@ Independent, **unofficial Telegram API client**, based on TelegramMessenger/Tele
 
 Complete corresponding source: https://github.com/eudd727150-lgtm/FlyChat-iOS/releases . Each **source-release asset** includes the modified main tree, checked-out dependency source, original license notices, build tools and a SHA-256 file manifest. The small GitHub repository is an index; use the attached full-source asset rather than its automatic Source code.zip.
 
-Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications dated 2026-12-09 and 2026-12-10 are summarized in `NOTICE` and `docs/flychat-distribution.md`.
+Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications through 2026-12-19 are summarized in `NOTICE` and `docs/flychat-distribution.md`.
 
 ## Changes
 
@@ -15,12 +15,14 @@ Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications dated 2
 - Basic access without an active subscription: up to five chosen primary-group accounts; other accounts remain signed in but paused, secondary unlock disabled.
 - Apple StoreKit subscription purchase, restore and verified entitlement handling.
 - Square chat-list avatars and startup/settings fixes.
+- A configurable 60-second automatic-lock grace interval and privacy cover while inactive.
+- A chat-history ordering assertion fix preserving sponsored-message insertion and sorting.
 
-Requested US subscription prices: USD 2/month or USD 20/year. These are pricing intentions until App Store products are configured; the purchase UI uses Apple's localized product prices. TeleDeck is separate from Telegram Premium. Official sponsored-message support is retained.
+Configured US subscription prices: USD 2/month or USD 20/year (not yet approved for sale); the purchase UI uses Apple's localized product prices. TeleDeck is separate from Telegram Premium. Official sponsored-message support is retained.
 
 ## Building your copy
 
-1. Extract the full source archive. Dependencies are already included; no private repository access is required for their source. Check `SOURCE-FILES.sha256` and `SOURCE-DEPENDENCIES.json` in the archive.
+1. Extract the full source archive. Dependencies are already included; no private repository access is required for their source. Check `SOURCE-MANIFEST.json` in the archive for per-file SHA-256 hashes, file modes, the source commit and all dependency revisions.
 2. Install the Xcode version pinned by `versions.json` and its iOS platform support, and Python 3. The Make wrapper resolves the pinned Bazel version. Read the upstream `README.md` for the standard build workflow.
 3. Copy `build-system/flychat-configuration.example.json` to a private file **outside this source tree**. Fill in your own Telegram API ID/hash, unique bundle ID, and Apple team ID. Keep credentials and signing material out of published repositories. Disable any capability your account cannot provision.
 4. Generate the project using the supported wrapper:
@@ -40,4 +42,4 @@ Support/privacy: https://eudd727150-lgtm.github.io/flychat-website/ . Contact: y
 
 App Store title: **TeleDeck: Unofficial Telegram**. Subtitle: **Multi-Account & Private Groups**. Chinese promotional text: 多账号切换，双密码分组，工作生活各有空间。
 
-Planned availability: all selectable App Store countries/regions except China mainland, subject to local requirements and Apple review; automatically adding future territories is disabled. The prior FlyChat source release remains a historical version. Publish corresponding updated source before distributing a TeleDeck binary. Existing Bundle ID, Keychain/app-group identifiers, StoreKit product IDs and public source/support URLs are retained for compatibility. See `docs/teledeck-app-store-release.md` and `docs/flychat-upstream-update.md`.
+Planned availability: all selectable App Store countries/regions except China mainland, subject to local requirements and Apple review; automatically adding future territories is disabled. The current complete source for TeleDeck 13.5 (10001) is published at https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10001 . The prior FlyChat source release remains historical. App Store submission is still in preparation. Existing Bundle ID, Keychain/app-group identifiers, StoreKit product IDs and public source/support URLs are retained for compatibility. See `docs/teledeck-app-store-release.md` and `docs/flychat-upstream-update.md`.

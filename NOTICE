@@ -13,3 +13,7 @@ Source releases: https://github.com/eudd727150-lgtm/FlyChat-iOS/releases
 Support: ydd727150@gmail.com
 
 Modifications dated 2026-12-10: TeleDeck display name and store metadata; user-selected dual-paper-plane blue icon and matching native welcome mark; worldwide-except-China-mainland release preparation and official-upstream checkpoint tooling. Existing Bundle ID, app groups, Keychain scopes and subscription product IDs are preserved.
+
+Modification dated 2026-12-19: remove a pre-normalization assertion in the sponsored-message history merge that caused a confirmed SIGTRAP on device. All ad entries and the existing combined-history sorting remain enabled.
+
+Modification dated 2026-12-19: one-minute configurable inactive grace period for local app locking; opaque inactive previews retained; explicit credential switching and cold-start locking remain available.

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-19",
   "basis": "Changes relative to upstream base commit; no original notices removed",
   "upstream_base": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
   "modified_or_added_files": [
@@ -12,6 +12,7 @@
     "README-TeleDeck.md",
     "Telegram/BUILD",
     "Telegram/FlyChatConfig.json",
+    "Telegram/TeleDeckIcon.png",
     "Telegram/Telegram-iOS/Telegram.icon/Assets/FlyChatMark.svg",
     "Telegram/Telegram-iOS/Telegram.icon/Assets/TeleDeck.png",
     "Telegram/Telegram-iOS/Telegram.icon/Assets/mtg.png",
@@ -51,6 +52,7 @@
     "submodules/TelegramUI/Components/Settings/SettingsModel/Tests/SettingsModelTests.swift",
     "submodules/TelegramUI/Components/Stories/AvatarStoryIndicatorComponent/Sources/AvatarStoryIndicatorComponent.swift",
     "submodules/TelegramUI/Sources/AppDelegate.swift",
+    "submodules/TelegramUI/Sources/ChatHistoryEntriesForView.swift",
     "submodules/TelegramUI/Sources/SharedAccountContext.swift",
     "tools/flychat-upstream.py"
   ],
