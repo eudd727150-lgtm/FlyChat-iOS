@@ -19,3 +19,5 @@ Modification dated 2026-12-19: remove a pre-normalization assertion in the spons
 Modification dated 2026-12-19: one-minute configurable inactive grace period for local app locking; opaque inactive previews retained; explicit credential switching and cold-start locking remain available.
 
 Modifications dated 2026-12-19 for TeleDeck 13.5 build 10002 include the corrected lock timeout text, iPad welcome screen sizing and account visibility during initial profile loading. The native TON wallet, transfers and staking are disabled for all users. This release targets 145 storefronts.
+
+Modification dated 2026-12-19 for build 10003 adds privacy manifests for the app and bundled frameworks. No new data collection or tracking is introduced.
