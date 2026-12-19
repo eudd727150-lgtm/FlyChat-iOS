@@ -21,3 +21,7 @@ Modification dated 2026-12-19: one-minute configurable inactive grace period for
 Modifications dated 2026-12-19 for TeleDeck 13.5 build 10002 include the corrected lock timeout text, iPad welcome screen sizing and account visibility during initial profile loading. The native TON wallet, transfers and staking are disabled for all users. This release targets 145 storefronts.
 
 Modification dated 2026-12-19 for build 10003 adds privacy manifests for the app and bundled frameworks. No new data collection or tracking is introduced.
+
+Modifications dated 2026-12-19: added a visible first-launch Telegram Test DC option, test number validation, a test-specific verification error and isolation of contact sync at login, passkey prompts and relogin tokens. Telegram server authentication and StoreKit eligibility remain required.
+
+Modifications dated 2026-12-20: supplied the background Live Location purpose in the main app plist and updated localized permission text. Removed the two embedded Apple camera fonts and their registrations. Camera text now uses the public UIKit system font APIs. No location authorization behavior changed.

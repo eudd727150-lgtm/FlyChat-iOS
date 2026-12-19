@@ -6,7 +6,7 @@ Independent, **unofficial Telegram API client**, based on TelegramMessenger/Tele
 
 Complete corresponding source: https://github.com/eudd727150-lgtm/FlyChat-iOS/releases . Each **source-release asset** includes the modified main tree, checked-out dependency source, original license notices, build tools and a SHA-256 file manifest. The small GitHub repository is an index; use the attached full-source asset rather than its automatic Source code.zip.
 
-Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications through 2026-12-19 are summarized in `NOTICE` and `docs/flychat-distribution.md`.
+Upstream base: `4334a025cfdfcbf10ed5d98d5f07914797e7c19f`. Modifications through 2026-12-20 are summarized in `NOTICE` and `docs/flychat-distribution.md`.
 
 ## Changes
 
@@ -42,10 +42,10 @@ Support/privacy: https://eudd727150-lgtm.github.io/flychat-website/ . Contact: y
 
 App Store title: **TeleDeck: Unofficial Telegram**. Subtitle: **Multi-Account & Private Groups**. Chinese promotional text: 多账号切换，双密码分组，工作生活各有空间。
 
-Build 10003 adds app and framework privacy manifests. It also fixes the blank screen that could occur while an account profile was still loading and adjusts the welcome screen to fit the iPad window. Native TON wallet, transfer and staking functions are disabled for all users.
+Build 10005 includes the Live Location purpose in the main app plist and uses system fonts in place of the two bundled Apple camera fonts. It also adds a visible Test Environment action on first launch for registered Telegram Test DC accounts. Test sign-in rejects personal numbers, disables contact sync at login, and keeps login tokens separate from production. Test servers may reject unregistered numbers or reset data. Telegram verifies sign-in and Apple verifies subscriptions. This build retains the app and framework privacy manifests. It also fixes the blank screen that could occur while an account profile was still loading and adjusts the welcome screen to fit the iPad window. Native TON wallet, transfer and staking functions are disabled for all users.
 
 The release is configured for 145 storefronts. China mainland, the 27 European Union member states including France, Afghanistan and Morocco are excluded. App Store submission is still in preparation.
 
-[TeleDeck 13.5 (10003) source and SHA-256 checksum](https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10003)
+[TeleDeck 13.5 (10005) source and SHA-256 checksum](https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10005)
 
-[Previous 13.5 (10002) source](https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10002)
+[Previous 13.5 (10003) source](https://github.com/eudd727150-lgtm/FlyChat-iOS/releases/tag/teledeck-source-13.5-10003)
